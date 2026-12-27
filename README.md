@@ -1,6 +1,8 @@
 # Koleksi Replay
 
-Website sederhana untuk menyimpan dan menonton ulang video TikTok yang tersedia secara publik.
+Website untuk membuka profil kreator TikTok melalui username dan menyimpan tautan video publik.
+
+Masukkan username (dengan atau tanpa `@`) untuk membuka profil kreator. TikTok tidak menyediakan akses bagi situs ini untuk mengambil arsip live yang sudah selesai; replay hanya dapat ditonton jika kreator membagikannya sebagai video publik. Tautan replay publik dapat ditambahkan ke koleksi pribadi browser.
 
 ## Hosting gratis dengan GitHub Pages
 

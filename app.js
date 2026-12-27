@@ -1,4 +1,7 @@
 const STORAGE_KEY = "replay.public-videos.v1";
+const profileForm = document.querySelector("#profile-form");
+const usernameInput = document.querySelector("#username");
+const profileMessage = document.querySelector("#profile-message");
 const form = document.querySelector("#replay-form");
 const urlInput = document.querySelector("#video-url");
 const titleInput = document.querySelector("#video-title");
@@ -12,6 +15,20 @@ const searchInput = document.querySelector("#search-input");
 
 let replays = [];
 let storageAvailable = true;
+
+profileForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  profileMessage.textContent = "";
+
+  const username = usernameInput.value.trim().replace(/^@/, "");
+  if (!/^[A-Za-z0-9._]{2,24}$/.test(username)) {
+    profileMessage.textContent = "Masukkan username TikTok yang valid (2–24 huruf, angka, titik, atau garis bawah).";
+    usernameInput.focus();
+    return;
+  }
+
+  window.open(`https://www.tiktok.com/@${encodeURIComponent(username)}`, "_blank", "noopener,noreferrer");
+});
 
 function parseTikTokUrl(value) {
   let url;
