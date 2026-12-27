@@ -27,7 +27,7 @@ profileForm.addEventListener("submit", (event) => {
     return;
   }
 
-  window.open(`https://www.tiktok.com/@${encodeURIComponent(username)}`, "_blank", "noopener,noreferrer");
+  window.location.assign(`https://www.tiktok.com/@${encodeURIComponent(username)}`);
 });
 
 function parseTikTokUrl(value) {
