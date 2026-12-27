@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101014">
+    <title>Replay — TikTok replay publik</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Replay, beranda">
+          <span class="brand-mark" aria-hidden="true">▶</span>
+          <span>replay<span class="brand-dot">.</span></span>
+        </a>
+        <span class="access-label"><span class="status-dot"></span> PUBLIK & BERIZIN</span>
+      </header>
+
+      <section class="intro" aria-labelledby="page-title">
+        <p class="eyebrow">ARSIP TONTONANMU</p>
+        <h1 id="page-title">Live-nya sudah selesai.<br><span>Replay-nya di sini.</span></h1>
+        <p class="intro-copy">Simpan dan tonton ulang video TikTok yang dibagikan secara publik oleh kreatornya.</p>
+      </section>
+
+      <section class="add-panel" aria-labelledby="add-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">TAMBAHKAN REPLAY</p>
+            <h2 id="add-heading">Masukkan tautan TikTok</h2>
+          </div>
+          <span class="step-badge">01 <span>/ 02</span></span>
+        </div>
+        <form id="replay-form">
+          <label for="video-url">Tautan video publik</label>
+          <div class="input-row">
+            <input id="video-url" name="url" type="url" placeholder="https://www.tiktok.com/@kreator/video/..." autocomplete="url" required>
+            <button type="submit">Tambahkan <span aria-hidden="true">↗</span></button>
+          </div>
+          <label class="optional-label" for="video-title">Judul atau nama kreator <span>(opsional)</span></label>
+          <input id="video-title" name="title" type="text" maxlength="100" placeholder="Contoh: Live musik Jumat malam">
+          <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="library" aria-labelledby="library-heading">
+        <div class="library-heading">
+          <div>
+            <p class="eyebrow">KOLEKSI PRIBADIMU</p>
+            <h2 id="library-heading">Replay tersimpan <span id="replay-count" class="count">0</span></h2>
+          </div>
+          <label class="search-box">
+            <span class="sr-only">Cari replay</span>
+            <span aria-hidden="true">⌕</span>
+            <input id="search-input" type="search" placeholder="Cari replay...">
+          </label>
+        </div>
+        <div id="replay-list" class="replay-grid"></div>
+        <div id="empty-state" class="empty-state">
+          <span class="empty-icon" aria-hidden="true">＋</span>
+          <h3>Belum ada replay</h3>
+          <p>Tambahkan tautan video TikTok publik untuk mulai membuat koleksimu.</p>
+        </div>
+        <p id="no-results" class="empty-state" hidden>Tidak ada replay yang cocok dengan pencarianmu.</p>
+        <p id="storage-message" class="storage-message" role="status"></p>
+      </section>
+
+      <footer>
+        <span>Replay hanya tersedia jika kreator membagikannya secara publik.</span>
+        <a href="https://www.tiktok.com/" target="_blank" rel="noopener noreferrer">Buka TikTok ↗</a>
+      </footer>
+    </main>
+  </body>
+</html>

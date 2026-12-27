@@ -1,0 +1,510 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
+
+:root {
+  color-scheme: dark;
+  font-family: "DM Sans", sans-serif;
+  background: #101014;
+  color: #f5f4f7;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --muted: #898891;
+  --line: #2c2b32;
+  --pink: #ff416c;
+  --cyan: #35d7d1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 12% 8%, rgb(255 65 108 / 8%), transparent 34rem),
+    radial-gradient(ellipse at 93% 30%, rgb(53 215 209 / 6%), transparent 29rem),
+    #101014;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.shell {
+  width: min(100% - 48px, 1024px);
+  margin: 0 auto;
+}
+
+.topbar {
+  height: 84px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgb(255 255 255 / 8%);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #fff;
+  font: 800 21px "Manrope", sans-serif;
+  letter-spacing: -1px;
+  text-decoration: none;
+}
+
+.brand-mark {
+  width: 31px;
+  height: 31px;
+  display: grid;
+  place-items: center;
+  padding-left: 2px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--pink), #ff805d);
+  font-size: 12px;
+}
+
+.brand-dot {
+  color: var(--pink);
+}
+
+.access-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #c7c5cc;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--cyan);
+  box-shadow: 0 0 12px rgb(53 215 209 / 65%);
+}
+
+.intro {
+  padding: 66px 0 38px;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: var(--pink);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.9px;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1,
+h2 {
+  font-family: "Manrope", sans-serif;
+}
+
+h1 {
+  margin-bottom: 13px;
+  font-size: clamp(36px, 6vw, 57px);
+  font-weight: 800;
+  letter-spacing: -2.8px;
+  line-height: 1.11;
+}
+
+h1 span {
+  color: #aaa8b2;
+}
+
+.intro-copy {
+  margin-bottom: 0;
+  color: #a6a4ad;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.add-panel {
+  padding: 25px 27px 23px;
+  border: 1px solid #38363e;
+  border-radius: 15px;
+  background: linear-gradient(135deg, rgb(255 255 255 / 4%), rgb(255 255 255 / 1%));
+  box-shadow: 0 14px 45px rgb(0 0 0 / 14%);
+}
+
+.section-heading,
+.library-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.section-heading .eyebrow,
+.library-heading .eyebrow {
+  margin-bottom: 5px;
+}
+
+h2 {
+  margin-bottom: 0;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -.55px;
+}
+
+.step-badge {
+  color: var(--pink);
+  font: 700 12px "Manrope", sans-serif;
+}
+
+.step-badge span {
+  color: #77757d;
+  font-weight: 500;
+}
+
+form {
+  margin-top: 23px;
+}
+
+form label {
+  display: block;
+  margin-bottom: 8px;
+  color: #c7c5cc;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  min-width: 0;
+  height: 44px;
+  padding: 0 13px;
+  border: 1px solid #38363e;
+  border-radius: 8px;
+  outline: none;
+  background: #17171c;
+  color: #f7f6f8;
+  font-size: 12px;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+
+input:focus {
+  border-color: #a8425b;
+  box-shadow: 0 0 0 3px rgb(255 65 108 / 10%);
+}
+
+input::placeholder {
+  color: #696771;
+}
+
+.input-row input {
+  flex: 1;
+}
+
+button {
+  border: 0;
+  cursor: pointer;
+}
+
+.input-row button {
+  flex: 0 0 auto;
+  height: 44px;
+  padding: 0 17px;
+  border-radius: 8px;
+  background: linear-gradient(115deg, #ff416c, #ff625c);
+  color: white;
+  font-size: 12px;
+  font-weight: 700;
+  transition: filter .15s ease, transform .15s ease;
+}
+
+.input-row button:hover {
+  filter: brightness(1.12);
+  transform: translateY(-1px);
+}
+
+.input-row button span {
+  margin-left: 8px;
+}
+
+.optional-label {
+  margin-top: 14px;
+}
+
+.optional-label span {
+  color: #77757d;
+  font-weight: 400;
+}
+
+#video-title {
+  width: 100%;
+}
+
+.form-message,
+.storage-message {
+  min-height: 0;
+  margin: 8px 0 0;
+  color: #ff9eae;
+  font-size: 11px;
+}
+
+.form-message:empty,
+.storage-message:empty {
+  display: none;
+}
+
+.library {
+  padding: 42px 0 0;
+}
+
+.library-heading {
+  margin-bottom: 19px;
+}
+
+.count {
+  display: inline-grid;
+  min-width: 22px;
+  height: 22px;
+  place-items: center;
+  margin-left: 5px;
+  border: 1px solid #3a3841;
+  border-radius: 7px;
+  color: #aaa8b2;
+  font: 600 10px "DM Sans", sans-serif;
+  vertical-align: 2px;
+}
+
+.search-box {
+  width: 215px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 10px;
+  border: 1px solid #333139;
+  border-radius: 8px;
+  color: #8b8992;
+}
+
+.search-box > span:first-child {
+  font-size: 19px;
+  line-height: 1;
+}
+
+.search-box input {
+  width: 100%;
+  height: 35px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  font-size: 11px;
+}
+
+.replay-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.replay-card {
+  overflow: hidden;
+  border: 1px solid #333139;
+  border-radius: 12px;
+  background: #17171c;
+}
+
+.player-wrap {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 9 / 12;
+  background:
+    radial-gradient(ellipse at 50% 25%, rgb(255 65 108 / 14%), transparent 50%),
+    #0b0b0e;
+}
+
+.player-wrap iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.card-details {
+  padding: 13px 14px 14px;
+}
+
+.card-title {
+  overflow: hidden;
+  margin: 0 0 7px;
+  color: #f2f0f4;
+  font-size: 12px;
+  font-weight: 600;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  color: #898791;
+  font-size: 10px;
+}
+
+.card-actions {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.card-actions a,
+.remove-button {
+  padding: 0;
+  background: none;
+  color: #bdbac4;
+  font-size: 10px;
+  text-decoration: none;
+}
+
+.card-actions a:hover,
+.remove-button:hover {
+  color: var(--pink);
+}
+
+.empty-state {
+  padding: 49px 20px 54px;
+  border: 1px dashed #35333c;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.empty-icon {
+  width: 37px;
+  height: 37px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 13px;
+  border-radius: 11px;
+  background: #242027;
+  color: var(--pink);
+  font-size: 20px;
+}
+
+.empty-state h3 {
+  margin-bottom: 6px;
+  font: 700 14px "Manrope", sans-serif;
+}
+
+.empty-state p {
+  max-width: 350px;
+  margin: auto;
+  color: #8c8993;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 38px;
+  padding: 19px 0 27px;
+  border-top: 1px solid rgb(255 255 255 / 8%);
+  color: #797780;
+  font-size: 10px;
+}
+
+footer a {
+  color: #cac8d0;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: var(--cyan);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@media (min-width: 760px) {
+  .replay-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 540px) {
+  .shell {
+    width: min(100% - 32px, 1024px);
+  }
+
+  .topbar {
+    height: 67px;
+  }
+
+  .access-label {
+    font-size: 8px;
+    letter-spacing: .8px;
+  }
+
+  .intro {
+    padding: 49px 0 30px;
+  }
+
+  h1 {
+    font-size: 39px;
+    letter-spacing: -2px;
+  }
+
+  .add-panel {
+    padding: 20px 17px 16px;
+  }
+
+  .input-row {
+    flex-direction: column;
+  }
+
+  .input-row button {
+    width: 100%;
+  }
+
+  .library-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  .replay-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .player-wrap {
+    aspect-ratio: 9 / 10;
+  }
+
+  footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
